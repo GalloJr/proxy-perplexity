@@ -7,6 +7,10 @@ dotenv.config();
 const app = express();
 app.use(express.json({ limit: "20mb" })); // ou 20mb, 50mb, etc.
 
+app.get("/status", (req, res) => {
+  res.send("<h1>Perplexity Proxy</h1><p>Status: <strong>working</strong></p>");
+});
+
 // Rota compatível com OpenAI
 app.post("/chat/completions", async (req, res) => {
   try {
