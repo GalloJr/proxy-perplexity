@@ -1,0 +1,14 @@
+[Unit]
+Description=Perplexity Proxy (OpenAI-compatible)
+After=network.target
+
+[Service]
+Type=simple
+WorkingDirectory=/opt/proxy-perplexity
+ExecStart=/usr/bin/node index.js
+Restart=always
+RestartSec=5
+Environment=NODE_ENV=production
+
+[Install]
+WantedBy=multi-user.target

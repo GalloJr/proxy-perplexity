@@ -1,8 +1,8 @@
 {
-  "name": "projects",
+  "name": "PerplexityProxy",
   "version": "1.0.0",
   "type": "module",
-  "description": "",
+  "description": "Proxy OpenAI-compatible para a API da Perplexity",
   "main": "index.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
@@ -15,5 +15,8 @@
     "dotenv": "^17.2.3",
     "express": "^5.2.1",
     "node-fetch": "^3.3.2"
+  },
+  "devDependencies": {
+    "node-windows": "^1.0.0-beta.8"
   }
 }
