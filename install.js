@@ -1,6 +1,13 @@
-const path = require("path");
-const { Service } = require("node-windows");
+import { fileURLToPath } from "url";
+import path from "path";
+import { Service } from "node-windows";
+import { createRequire } from "module";
+
+const require = createRequire(import.meta.url);
 const packageJson = require("./package.json");
+
+const __filename = fileURLToPath(import.meta.url);
+const __dirname = path.dirname(__filename);
 
 const config = {
   name: packageJson.name,
